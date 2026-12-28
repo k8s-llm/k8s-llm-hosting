@@ -9,6 +9,7 @@ resources:
   - ./open-webui/
   - ./qwen3-06b/
   - ./qwen25-coder/
+  - ./qwen3-8/
   - ./traefik/
 configurations:
   - kustomizeconfig.yaml
